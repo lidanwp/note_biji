@@ -68,6 +68,9 @@ const formatChars = (chars) => {
 
 <style scoped>
 .auth-shell {
+  position: relative;
+  /* 建立独立层叠上下文，让 ::before 的 z-index:-1 落在内容之下、背景之上 */
+  isolation: isolate;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -75,11 +78,27 @@ const formatChars = (chars) => {
   gap: 20px;
   min-height: 100vh;
   padding: 32px 16px;
-  /* 暖色底：区别于站内冷紫，传达"回到人群中"的温度 */
+  /* 暖色底 + 对角双光：区别于站内冷紫，传达"回到人群中"的温度。
+     两团光一上一下制造轻微的明暗变化，避免大面积平涂带来的未完成感。 */
   background:
-    radial-gradient(1100px 520px at 50% -8%, var(--auth-glow), transparent 62%),
+    radial-gradient(920px 460px at 50% -6%, var(--auth-glow), transparent 60%),
+    radial-gradient(760px 480px at 88% 108%, var(--auth-glow-2), transparent 62%),
     var(--auth-bg);
   font-family: var(--font-family-base);
+}
+
+/* 点阵纸纹理：呼应"笔记站"的物理形态，属语义而非装饰。
+   必须用径向渐隐 —— 否则点阵铺满大屏会变成"贴墙纸"，比平涂更糟。 */
+.auth-shell::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background-image: radial-gradient(circle, var(--auth-grid) 1.1px, transparent 1.2px);
+  background-size: 22px 22px;
+  -webkit-mask-image: radial-gradient(ellipse 64% 58% at 50% 46%, #000 30%, transparent 100%);
+  mask-image: radial-gradient(ellipse 64% 58% at 50% 46%, #000 30%, transparent 100%);
+  pointer-events: none;
 }
 
 .auth-card {

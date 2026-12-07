@@ -58,7 +58,7 @@
   --auth-input-bg-focus: #ffffff;
   --auth-border: #ebe2d8;
   --auth-text: #2e211a;
-  --auth-text-muted: #7a6a5e;
+  --auth-text-muted: #6b5a4e;
   --auth-text-faint: #b9aca0;
   --auth-accent: #d97236;
   --auth-accent-hover: #c4612a;
@@ -67,6 +67,11 @@
   --auth-accent-ring: rgba(217, 114, 54, 0.16);
   --auth-success: #2f8f5b;
   --auth-danger: #c8452f;
+
+  /* 点阵纸纹理：呼应"笔记站"的物理形态，不是纯装饰 */
+  --auth-grid: rgba(120, 92, 70, 0.13);
+  /* 第二团环境光：右下角，给背景一个对角的光感变化，避免大面积平涂 */
+  --auth-glow-2: rgba(217, 114, 54, 0.09);
 }
 
 /* ===== 暗色主题 ===== */
@@ -106,6 +111,9 @@
   --auth-accent-ring: rgba(229, 138, 79, 0.2);
   --auth-success: #46a973;
   --auth-danger: #e06a52;
+
+  --auth-grid: rgba(240, 220, 200, 0.08);
+  --auth-glow-2: rgba(229, 138, 79, 0.07);
 
   /* memory-box 暗色模式 → 与卡片背景一致 */
   --memory-box-bg: #1a1a2e;
