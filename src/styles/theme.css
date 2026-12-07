@@ -49,6 +49,24 @@
   --font-size-base: 16px;
   --line-height-base: 1.7;
   --font-family-base: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+
+  /* ===== 登录/注册页专用令牌（暖色，刻意区别于站内冷紫） ===== */
+  --auth-bg: #faf6f1;
+  --auth-glow: rgba(234, 138, 76, 0.14);
+  --auth-card-bg: #ffffff;
+  --auth-input-bg: #fdfbf9;
+  --auth-input-bg-focus: #ffffff;
+  --auth-border: #ebe2d8;
+  --auth-text: #2e211a;
+  --auth-text-muted: #7a6a5e;
+  --auth-text-faint: #b9aca0;
+  --auth-accent: #d97236;
+  --auth-accent-hover: #c4612a;
+  --auth-accent-ink: #a9521f;
+  --auth-accent-soft: rgba(217, 114, 54, 0.1);
+  --auth-accent-ring: rgba(217, 114, 54, 0.16);
+  --auth-success: #2f8f5b;
+  --auth-danger: #c8452f;
 }
 
 /* ===== 暗色主题 ===== */
@@ -70,6 +88,24 @@
   --border-light: #22223a;
 
   --accent-light: rgba(102, 126, 234, 0.2);
+
+  /* 登录/注册页暗色：保持暖调，仅降亮度 */
+  --auth-bg: #17120f;
+  --auth-glow: rgba(234, 138, 76, 0.1);
+  --auth-card-bg: #201a16;
+  --auth-input-bg: #191411;
+  --auth-input-bg-focus: #15110e;
+  --auth-border: #34291f;
+  --auth-text: #f0e7de;
+  --auth-text-muted: #a3927f;
+  --auth-text-faint: #6b5c4e;
+  --auth-accent: #e58a4f;
+  --auth-accent-hover: #f09a60;
+  --auth-accent-ink: #f0a878;
+  --auth-accent-soft: rgba(229, 138, 79, 0.14);
+  --auth-accent-ring: rgba(229, 138, 79, 0.2);
+  --auth-success: #46a973;
+  --auth-danger: #e06a52;
 
   /* memory-box 暗色模式 → 与卡片背景一致 */
   --memory-box-bg: #1a1a2e;
